@@ -1,0 +1,32 @@
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { createStaticNavigation } from '@react-navigation/native';
+import { SCREEN_NAMES } from '../constants/screenNames';
+import SplashScreen from '../screens/Splash';
+import OnboardingScreen from '../screens/Onboarding';
+import UploadYourVideoScreen from '../screens/UploadYourVideo';
+import OTPScreen from '../screens/Otp';
+import PrivacyPolicyScreen from '../screens/PrivacyPolicy';
+import RecordVideoScreen from '../screens/RecordVideo';
+import PreviewVideoScreen from '../screens/PreviewVideo';
+import UploadVideoFromDeviceScreen from '../screens/UploadVideoFromDevice';
+import SuccessScreen from '../screens/Success';
+
+export const RootStack = createNativeStackNavigator({
+  initialRouteName: SCREEN_NAMES.SPLASH,
+  screenOptions: {
+    headerShown: false,
+  },
+  screens: {
+    [SCREEN_NAMES.SPLASH]: SplashScreen,
+    [SCREEN_NAMES.ONBOARDING]: OnboardingScreen,
+    [SCREEN_NAMES.UPLOAD_YOUR_VIDEO]: UploadYourVideoScreen,
+    [SCREEN_NAMES.OTP]: OTPScreen,
+    [SCREEN_NAMES.PRIVACY_POLICY]: PrivacyPolicyScreen,
+    [SCREEN_NAMES.RECORD_VIDEO]: RecordVideoScreen,
+    [SCREEN_NAMES.PREVIEW_VIDEO]: PreviewVideoScreen,
+    [SCREEN_NAMES.UPLOAD_VIDEO_FROM_DEVICE]: UploadVideoFromDeviceScreen,
+    [SCREEN_NAMES.SUCCESS]: SuccessScreen,
+  },
+});
+
+export const Navigation = createStaticNavigation(RootStack);
