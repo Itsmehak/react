@@ -124,8 +124,15 @@ const RecordVideoScreen = () => {
                             ) : (
                                 <View style={styles.loaderContainer}>
                                     <Text style={styles.errorText}>
-                                        {!device ? 'Camera not found' : 'Permission denied'}
+                                        {!device ? 'Camera not found (Simulator)' : 'Permission denied'}
                                     </Text>
+                                    {!device && __DEV__ && (
+                                        <Button
+                                            title="Simulate Recording (Dev)"
+                                            onPress={() => navigation.navigate(SCREEN_NAMES.PREVIEW_VIDEO, { videoPath: 'dummy_path' })}
+                                            style={{ marginTop: 20 }}
+                                        />
+                                    )}
                                 </View>
                             )}
                             {isRecording && (
@@ -156,8 +163,8 @@ const RecordVideoScreen = () => {
                         <AppFooter />
                     </View>
                 </AppCard>
-            </View>
-        </Container>
+            </View >
+        </Container >
     );
 };
 
