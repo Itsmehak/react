@@ -4,6 +4,7 @@ import { Button } from '../../components/buttons';
 import {
     Container,
     AppCard,
+    AppHeader,
     AppFooter,
     AppTitle,
     AppDescription,
@@ -19,6 +20,7 @@ const SuccessScreen = () => {
         <Container
             useGradient
             topSafeArea={true}
+            renderHeader={<AppHeader showBack={true} />}
             isScrollable={false}
         >
             <View style={styles.mainContainer}>

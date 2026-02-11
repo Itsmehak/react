@@ -81,7 +81,7 @@ const OTPScreen = () => {
     <Container
       topSafeArea={true}
       useGradient
-      renderHeader={<AppHeader showBack={false} />}
+      renderHeader={<AppHeader showBack={true} />}
       isScrollable
       renderBottom={
         <View style={styles.bottomActions}>

@@ -4,6 +4,7 @@ import { Button } from '../../components/buttons';
 import {
   Container,
   AppCard,
+  AppHeader,
   AppFooter,
   AppStepper,
   AppTitle,
@@ -22,11 +23,14 @@ const UploadYourVideoScreen = () => {
       useGradient
       topSafeArea={true}
       renderHeader={
-        <AppStepper
-          steps={['Upload Your Video', 'Upload Your Audio']}
-          currentStep={0}
-          progress={0.4}
-        />
+        <View>
+          <AppHeader showBack={true} />
+          <AppStepper
+            steps={['Upload Your Video', 'Upload Your Audio']}
+            currentStep={0}
+            progress={0.4}
+          />
+        </View>
       }
       isScrollable={false}
     >
@@ -62,7 +66,7 @@ const UploadYourVideoScreen = () => {
           </View>
         </AppCard>
       </View>
-    </Container>
+    </Container >
   );
 };
 

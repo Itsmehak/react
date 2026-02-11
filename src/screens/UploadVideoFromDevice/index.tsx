@@ -3,6 +3,7 @@ import { hp, wp, fp } from '../../utils';
 import {
     Container,
     AppCard,
+    AppHeader,
     AppFooter,
     AppStepper,
     AppTitle,
@@ -23,11 +24,14 @@ const UploadVideoFromDeviceScreen = () => {
             useGradient
             topSafeArea={true}
             renderHeader={
-                <AppStepper
-                    steps={['Upload Your Video', 'Upload Your Audio']}
-                    currentStep={0}
-                    progress={0.4}
-                />
+                <View>
+                    <AppHeader showBack={true} />
+                    <AppStepper
+                        steps={['Upload Your Video', 'Upload Your Audio']}
+                        currentStep={0}
+                        progress={0.4}
+                    />
+                </View>
             }
             isScrollable={false}
         >
@@ -54,7 +58,7 @@ const UploadVideoFromDeviceScreen = () => {
                     </View>
                 </AppCard>
             </View>
-        </Container>
+        </Container >
     );
 };
 
