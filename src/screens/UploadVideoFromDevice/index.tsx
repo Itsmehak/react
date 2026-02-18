@@ -46,7 +46,7 @@ const UploadVideoFromDeviceScreen = () => {
                         />
 
                         {/* Upload Area Placeholder */}
-                        <TouchableOpacity style={styles.uploadPlaceholder} onPress={() => navigation.navigate(SCREEN_NAMES.PREVIEW_VIDEO)}>
+                        <TouchableOpacity style={styles.uploadPlaceholder} onPress={() => navigation.navigate(SCREEN_NAMES.PREVIEW_VIDEO, { videoPath: '' })}>
                             <SVGS.UPLOAD width={wp(24)} height={hp(24)} style={{ marginBottom: hp(8) }} />
                             <Text style={styles.uploadText}>Upload File</Text>
                             <Text style={styles.subText}>File supported (MP4/MOV only)</Text>

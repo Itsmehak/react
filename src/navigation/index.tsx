@@ -10,6 +10,10 @@ import RecordVideoScreen from '../screens/RecordVideo';
 import PreviewVideoScreen from '../screens/PreviewVideo';
 import UploadVideoFromDeviceScreen from '../screens/UploadVideoFromDevice';
 import SuccessScreen from '../screens/Success';
+import UploadYourAudioScreen from '../screens/UploadYourAudio';
+import RecordAudioScreen from '../screens/RecordAudio';
+import PreviewAudioScreen from '../screens/PreviewAudio';
+import { Scan } from 'iconsax-react-nativejs';
 
 export const RootStack = createNativeStackNavigator({
   initialRouteName: SCREEN_NAMES.SPLASH,
@@ -26,6 +30,9 @@ export const RootStack = createNativeStackNavigator({
     [SCREEN_NAMES.PREVIEW_VIDEO]: PreviewVideoScreen,
     [SCREEN_NAMES.UPLOAD_VIDEO_FROM_DEVICE]: UploadVideoFromDeviceScreen,
     [SCREEN_NAMES.SUCCESS]: SuccessScreen,
+    [SCREEN_NAMES.UPLOAD_YOUR_AUDIO] : UploadYourAudioScreen ,
+    [SCREEN_NAMES.RECORD_AUDIO] : RecordAudioScreen,
+    [SCREEN_NAMES.PREVIEW_AUDIO] : PreviewAudioScreen,
   },
 });
 

@@ -16,6 +16,7 @@
     "iconsax-react-nativejs": "^0.0.8",
     "react": "19.2.0",
     "react-native": "0.83.1",
+    "react-native-nitro-modules": "^0.33.9",
     "react-native-safe-area-context": "^5.5.2",
     "react-native-screens": "^4.23.0",
     "react-native-svg": "^15.15.3",

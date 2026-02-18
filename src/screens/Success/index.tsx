@@ -37,7 +37,7 @@ const SuccessScreen = () => {
                             <Button
                                 title="Continue"
                                 fullWidth
-                                onPress={() => navigation.navigate(SCREEN_NAMES.ONBOARDING)}
+                                onPress={() => navigation.navigate(SCREEN_NAMES.UPLOAD_YOUR_AUDIO )}
                             />
                         </View>
 

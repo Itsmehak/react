@@ -12,6 +12,9 @@ export type RootStackParamList = {
   [SCREEN_NAMES.PREVIEW_VIDEO]: { videoPath?: string };
   [SCREEN_NAMES.UPLOAD_VIDEO_FROM_DEVICE]: undefined;
   [SCREEN_NAMES.SUCCESS]: undefined;
+  [SCREEN_NAMES.UPLOAD_YOUR_AUDIO]: undefined;
+  [SCREEN_NAMES.RECORD_AUDIO] : undefined;
+  [SCREEN_NAMES.PREVIEW_AUDIO] : { audioPath?: string} ;
 };
 
 // Navigation prop types for each screen
@@ -58,4 +61,19 @@ export type UploadVideoFromDeviceScreenNavigationProp = NativeStackNavigationPro
 export type SuccessScreenNavigationProp = NativeStackNavigationProp<
   RootStackParamList,
   typeof SCREEN_NAMES.SUCCESS
+>;
+
+export type UploadYourAudioScreenNavigationProp = NativeStackNavigationProp<
+  RootStackParamList,
+  typeof SCREEN_NAMES.UPLOAD_YOUR_AUDIO
+>;
+
+export type RecordAudioScreenNavigationProp = NativeStackNavigationProp<
+  RootStackParamList,
+  typeof SCREEN_NAMES.RECORD_AUDIO
+>;
+
+export type PreviewAudioScreenNavigationProp = NativeStackNavigationProp<
+  RootStackParamList,
+  typeof SCREEN_NAMES.PREVIEW_AUDIO
 >;

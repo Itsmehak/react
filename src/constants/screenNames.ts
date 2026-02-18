@@ -8,4 +8,7 @@ export const SCREEN_NAMES = {
   PREVIEW_VIDEO: 'PreviewVideo',
   UPLOAD_VIDEO_FROM_DEVICE: 'UploadVideoFromDevice',
   SUCCESS: 'Success',
+  UPLOAD_YOUR_AUDIO : 'UploadYourAudio',
+  RECORD_AUDIO : 'Record_Audio' ,
+  PREVIEW_AUDIO : 'PreviewAudio',
 } as const;
