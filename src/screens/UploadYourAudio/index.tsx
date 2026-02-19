@@ -46,7 +46,7 @@ const UploadYourAudioScreen = () => {
 Ensure you’re in a quiet environment for best results."
                 mB={hp(22)}
               />
-              <SVGS.UPLOAD style={{ marginBottom: hp(22) }} width={wp(120)} height={hp(120)} />
+              <SVGS.AUDIO style={{ marginBottom: hp(22) }} width={wp(120)} height={hp(120)} />
               {/* Action Button */}
               <View style={styles.buttonRow}>
                 <Button
@@ -58,7 +58,7 @@ Ensure you’re in a quiet environment for best results."
                   title="Upload Audio"
                   variant="outline"
                   style={styles.flexButton}
-                  onPress={() => navigation.navigate(SCREEN_NAMES.UPLOAD_VIDEO_FROM_DEVICE)}
+                  onPress={() => navigation.navigate(SCREEN_NAMES.UPLOAD_AUDIO_FROM_DEVICE)}
                 />
               </View>
   

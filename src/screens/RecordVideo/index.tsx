@@ -90,7 +90,7 @@ const RecordVideoScreen = () => {
                     <AppStepper
                         steps={['Upload Your Video', 'Upload Your Audio']}
                         currentStep={0}
-                        progress={0.4}
+                        progress={0.2}
                     />
                 </View>
             }

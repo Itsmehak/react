@@ -44,7 +44,8 @@ const PreviewAudioScreen = () => {
                     <View style={{ alignItems: 'center' }}>
                         <AppTitle title="Preview Your Recorded Audio" mB={hp(4)} />
                         <AppDescription
-                            text="Please upload a short video as instructed. Make sure your face is clearly visible and the video is recorded in good lighting."
+                            text="Now upload the required audio sample.
+Ensure you’re in a quiet environment for best results."
                             mB={hp(22)}
                             textAlign="center"
                         />
@@ -57,16 +58,10 @@ const PreviewAudioScreen = () => {
                         </View>
 
                         <View style={styles.buttonRow}>
-                            <Button
-                                title="Record Again"
-                                variant="outline"
+                          <Button
+                                title="Continue"
                                 style={styles.flexButton}
-                                onPress={() => navigation.navigate(SCREEN_NAMES.RECORD_AUDIO)}
-                            />
-                            <Button
-                                title="Next"
-                                style={styles.flexButton}
-                                onPress={() => navigation.navigate(SCREEN_NAMES.SUCCESS)}
+                                onPress={() => navigation.navigate(SCREEN_NAMES.THANK_YOU)}
                             />
                         </View>
 

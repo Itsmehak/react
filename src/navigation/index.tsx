@@ -13,6 +13,8 @@ import SuccessScreen from '../screens/Success';
 import UploadYourAudioScreen from '../screens/UploadYourAudio';
 import RecordAudioScreen from '../screens/RecordAudio';
 import PreviewAudioScreen from '../screens/PreviewAudio';
+import UploadAudioFromDeviceScreen from '../screens/UploadAudioFromDevice';
+import ThankYouScreen from '../screens/ThankYou';
 import { Scan } from 'iconsax-react-nativejs';
 
 export const RootStack = createNativeStackNavigator({
@@ -33,6 +35,8 @@ export const RootStack = createNativeStackNavigator({
     [SCREEN_NAMES.UPLOAD_YOUR_AUDIO] : UploadYourAudioScreen ,
     [SCREEN_NAMES.RECORD_AUDIO] : RecordAudioScreen,
     [SCREEN_NAMES.PREVIEW_AUDIO] : PreviewAudioScreen,
+    [SCREEN_NAMES.UPLOAD_AUDIO_FROM_DEVICE] : UploadAudioFromDeviceScreen,
+    [SCREEN_NAMES.THANK_YOU] : ThankYouScreen,
   },
 });
 

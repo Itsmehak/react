@@ -15,6 +15,8 @@ import {
 import { useNavigation } from '@react-navigation/native';
 import { SCREEN_NAMES } from '../../constants/screenNames';
 import { RecordVideoScreenNavigationProp } from '../../navigation/types';
+import App from '../../../App';
+import { SVGS } from '../../constants/svgs';
 
 const RecordVideoScreen = () => {
     const navigation = useNavigation<RecordVideoScreenNavigationProp>();
@@ -99,15 +101,25 @@ const RecordVideoScreen = () => {
             <View style={styles.mainContainer}>
                 <AppCard isShowRightIcon={true}>
                     <View style={{ alignItems: 'center' }}>
-                        <AppTitle title="Record Your Video" mB={hp(4)} />
+                        <AppTitle title="Record Your Audio" mB={hp(4)} />
                         <AppDescription
-                            text="Please upload a short video as instructed. Make sure your face is clearly visible and the video is recorded in good lighting."
+                            text="Now upload the required audio sample.
+Ensure you’re in a quiet environment for best results."
                             mB={hp(22)}
                             textAlign="center"
                         />
 
+                        <View>
+                            <AppTitle
+                                title="Your security is our top priority – protected by advanced encryption. Stay safe, stay verified with GhostProof."
+                                color='#00B5AD'
+                                textAlign="center"
+                            />
+                            <SVGS.RECORD style={{ marginBottom: hp(22) }} width={wp(120)} height={hp(120)} />
+                        </View>
+
                         {/* Recording Area */}
-                        <View style={[styles.recordingPlaceholder, isRecording && styles.recordingActive]}>
+                        {/* <View style={[styles.recordingPlaceholder, isRecording && styles.recordingActive]}>
                             {device != null && (hasCameraPermission && hasMicrophonePermission) ? (
                                 <>
                                     <Camera
@@ -145,7 +157,7 @@ const RecordVideoScreen = () => {
                                     <Text style={styles.timerText}>{formatTime(seconds)}</Text>
                                 </View>
                             )}
-                        </View>
+                        </View> */}
 
                         <View style={styles.buttonContainer}>
                             {isRecording ? (
